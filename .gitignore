@@ -1,0 +1,10 @@
+node_modules/
+dist/
+target/
+*.log
+.idea/
+.vscode/
+
+content-ai-web/node_modules/
+content-ai-web/dist/
+content-ai-server/target/
